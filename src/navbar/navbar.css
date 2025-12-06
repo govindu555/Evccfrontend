@@ -1,0 +1,31 @@
+.navmain{
+    width: 90vw;
+    display: flex;
+    position: fixed;
+    top: 12px;
+    margin-left: 20px;
+    margin-right: 10px;
+}
+
+.navmain2{
+    margin-top: 25px;
+}
+.navhead{
+    font-size: 25px;
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+    margin-right: 100px;
+}
+
+.navhead1:hover{
+      cursor: pointer;
+      text-decoration: underline;
+      color: blue;
+}
+
+.navhead1{
+    font-size: 15px;
+    margin-left: 100px;
+    margin-top: 50px;
+    color: black;
+}

@@ -1,0 +1,98 @@
+.productmain{
+    width: 90vw;
+    margin: 30px;
+    position: absolute;
+    top: 70px;
+}
+
+.producthead{
+    width: 90vw;
+    text-align: center;
+    font-weight: 400;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.productpart1{
+    width: 15vw;
+}
+
+.search{
+    width: 230px;
+    height: 35px;
+    text-align: center;
+}
+
+.select{
+    width: 200px;
+    height: 35px;
+    text-align: center;
+}
+
+.select:hover{
+    cursor: pointer;
+}
+
+.producthead1{
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+input[type=checkbox]{
+    transform: scale(1.4);
+}
+
+.filter{
+    margin-top: 18px;
+}
+
+.text{
+    margin-left: 15px;
+}
+
+.text:hover{
+    cursor: pointer;
+}
+
+.productmain2{
+    display: flex;
+}
+
+.productpart2{
+    display: grid;
+    grid-template-columns: 350px 350px 350px;
+    margin-left: 50px;
+    overflow-y: scroll;
+    height: 50vh;
+}
+
+.image{
+    width: 250px;
+    height: 250px;
+}
+
+.page{
+    text-align: center;
+    margin-top: 5px;
+}
+
+.value{
+    margin-left: 15px;
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+.text2{
+    font-size: 15px;
+    color: black;
+}
+
+.product2{
+    margin: 20px;
+    text-align: center;
+}
+
+.btn:hover{
+    background-color: blue;
+    color: white;
+}

@@ -1,0 +1,30 @@
+.onemain{
+    width: 50vw;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(245, 245, 245);
+    margin-left: 300px;
+    margin-right: 300px;
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.onemain2{
+    margin-left: 30px;
+}
+
+.onehead{
+    font-size: 15px;
+}
+
+.oneimage{
+    width: 300px;
+    height: 300px;
+}
+
+
+.onebtn{
+    background-color: bisque;
+    margin-right: 20px;
+    margin-top: 30px;
+}
